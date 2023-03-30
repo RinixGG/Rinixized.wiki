@@ -5,6 +5,7 @@ I highly recommend you to use [Prism Launcher](https://prismlauncher.org) becaus
 2. Select the "Modrinth" tab in the menu on the left
 3. Type "Rinixized" into the search box
 4. Select and install the latest version
+## How to update modpack
 When the modpack got updated you can update it in your launcher:
 1. Select "Edit" on the right menu
 2. Go to "Modrinth" tab
@@ -17,6 +18,7 @@ When the modpack got updated you can update it in your launcher:
 2. Выберите вкладку "Modrinth" в меню слева
 3. Впишите "Rinixized" в поисковую строку
 4. Выберите и установите последнюю версию
+## Как обновлять модпак
 Когда выйдет обновление модпака, вы сможете обновить его прямо в лаунчере:
 1. Нажмите кнопку "Редактировать"
 2. Перейдите во вкладку "Modrinth" в меню слева
