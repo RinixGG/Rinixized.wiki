@@ -33,6 +33,7 @@
 13. [OptiGUI](https://modrinth.com/mod/optigui) - a client side drop-in replacement for OptiFine custom GUIs.
 14. [CIT Resewn](https://modrinth.com/mod/cit-resewn) - re-implements MCPatcher's CIT.
 15. [CEM](https://modrinth.com/mod/cem) - adds Custom Entity Models support. (Will be replaced with EMF soon)
+16. [ETF](https://modrinth.com/mod/entitytexturefeatures) - emissive, random & custom texture support for entities in resourcepacks just like Optifine.
 
 ## Technical mods
 1. [Litematica](https://www.curseforge.com/minecraft/mc-mods/litematica) - display a hologram version of a structure, which shows you exactly how to build the structure and where to place the blocks.
@@ -52,5 +53,28 @@
 3. [FastQuit](https://modrinth.com/mod/fastquit) - Lets you return to the Title Screen early while your world is still saving in the background.
 4. [Simple Discord RPC](https://modrinth.com/mod/simple-discord-rpc) - a simple to use Discord RPC mod for Minecraft.
 5. [Status Effect Timer](https://modrinth.com/mod/statuseffecttimer) - overlay a timer on the Vanilla status effect HUD icons.
-
-
+6. [Dark Loading Screen](https://modrinth.com/mod/dark-loading-screen) - makes the loading screen darker.
+7. [Show Keybins](https://modrinth.com/mod/showkeybinds) - displays key binding on the inventory slot.
+8. [Wavey capes](https://modrinth.com/mod/wavey-capes) - animates the cape.
+9. [Not Enough Animations](https://modrinth.com/mod/not-enough-animations) - first-person animations to the third-person.
+10. [Thorium](https://modrinth.com/mod/thorium) - fixes 50+ small bugs and annoyances in Minecraft.
+11. [Chat Heads](https://modrinth.com/mod/chat-heads) - adds player heads next to chat messages.
+12. [Copyshot](https://modrinth.com/mod/copyshot) - copies screenshots to your clipboard when you take them.
+13. [Advancementinfo](https://modrinth.com/mod/advancementinfo) - shows more information about advancement requirements.
+14. [AntiGhost](https://modrinth.com/mod/antighost) - asks the server to resend all blocks around the player within a 4 block radius cube.
+15. [MixinTrace](https://modrinth.com/mod/mixintrace) - adds a list of mixins in the stack trace to crash reports.
+16. [DCCH](https://modrinth.com/mod/dcch) - mod that doesn't clear the messages you've sent from up arrow on disconnect/relog.
+17. [Better Barriers](https://modrinth.com/mod/betterbarriers) - renders barrier blocks in an improved way.
+18. [MoreChatHistory](https://modrinth.com/mod/morechathistory) - increases the maximum length of the chat history, from the vanilla 100 messages to 16384.
+19. [Symbol Chat](https://modrinth.com/mod/symbol-chat) - adds a symbol/emoji menu as well as writing in different unicode fonts.
+20. [ChatCalc](https://modrinth.com/mod/chatcalc) - simple mod that turns your chat into a calculator.
+21. [Debugify](https://modrinth.com/mod/debugify) - fixes Minecraft bugs.
+22. [Language Reload](https://modrinth.com/mod/language-reload) - reduces load times and adds fallbacks for languages and more.
+23. [3D Skin Layers](https://modrinth.com/mod/3dskinlayers) - replaces the usually flat second layer of player skins with a 3d modeled version.
+24. [Recipe Unlocker](https://modrinth.com/mod/recipes) - unlocks all the crafting table(furnace, smoker, blast furnace) recipes.
+25. [Inspecio](https://modrinth.com/mod/inspecio) - adds more fancy tooltips.
+26. [Recursive Resources](https://modrinth.com/mod/recursiveresources) - enhances the resource pack menu with folder support.
+27. [Better Statistics Screen](https://modrinth.com/mod/better-stats) - improves the statistics screen and makes it more useful.
+28. [StairAutoJump](https://modrinth.com/mod/stairautojump) - turns on auto jump when in/on stairs so that you can move faster.
+29. [AutoRun](https://modrinth.com/mod/autorun) - toggles walking through a configurable keybinding(you can auto-ride boats).
+30. [Numeral Ping](https://modrinth.com/mod/numeral-ping) - display the ping for each player.
