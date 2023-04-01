@@ -10,7 +10,7 @@
 7. [More Culling Extra](https://modrinth.com/mod/morecullingextra) - addon to More Culling.
 8. [ImmediatelyFast](https://modrinth.com/mod/immediatelyfast) - generally optimizes all immediate mode rendering.
 9. [Alternate Current](https://modrinth.com/mod/alternate-current) - reducing the lag caused by redstone dust, by optimizing the power calculations and reducing the number of shape and block updates emitted. btw, it's non-locational, so [this](https://youtu.be/CcjwjvzEsqU?t=232) 0-tick piston design won't work, use [this](https://user-images.githubusercontent.com/73175330/229312854-84103c45-5213-4afb-83d0-df8dc637a923.png) instead.
-10. [Exordium](https://modrinth.com/mod/exordium) - render the GUI at a lower framerate to speed up worldrendering.
+10. [Exordium](https://modrinth.com/mod/exordium) - renders the GUI at a lower framerate to speed up worldrendering.
 11. [Krypton](https://modrinth.com/mod/krypton) - optimizes the Minecraft networking stack.
 12. [Dynamic FPS](https://modrinth.com/mod/dynamic-fps) -  automatically reduces the speed at which Minecraft renders when it's not focused.
 13. [Memory Leak Fix](https://modrinth.com/mod/memoryleakfix) -  fixes multiple memory leaks in Minecraft.
@@ -43,7 +43,7 @@
 5. [Litematica Printer](https://modrinth.com/mod/litematica-printer-easyplace-extension) - the main purpose of this printer is building most of the redstone contraption safely, without activating it.
 6. [Carpet](https://modrinth.com/mod/carpet) - carpet is a mod for vanilla Minecraft that allows you to take full control of what matters from a technical perspective of the game.
 7. [Carpet Extra](https://www.curseforge.com/minecraft/mc-mods/carpet-extra) - addon mod for the carpet mod.
-8. [Technical Utilities](https://modrinth.com/mod/techutils) - Tech Utils is a mod providing client-side tweaks for Litematica, WorldEdit and other small utilities.
+8. [Technical Utilities](https://modrinth.com/mod/techutils) - tech utils is a mod providing client-side tweaks for litematica, WorldEdit and other small utilities.
 9. [TweakerMore](https://modrinth.com/mod/tweakermore) - A collection of client-side tweak kits for enhance your Minecraft game experience.
 10. [TweakerPlus](https://modrinth.com/mod/tweakerplus) - A collection of client-side tweak kits for enhance your Minecraft game experience.
 
@@ -77,4 +77,4 @@
 27. [Better Statistics Screen](https://modrinth.com/mod/better-stats) - improves the statistics screen and makes it more useful.
 28. [StairAutoJump](https://modrinth.com/mod/stairautojump) - turns on auto jump when in/on stairs so that you can move faster.
 29. [AutoRun](https://modrinth.com/mod/autorun) - toggles walking through a configurable keybinding(you can auto-ride boats).
-30. [Numeral Ping](https://modrinth.com/mod/numeral-ping) - display the ping for each player.
+30. [Numeral Ping](https://modrinth.com/mod/numeral-ping) - displays the ping for each player.
