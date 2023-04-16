@@ -33,7 +33,7 @@
 13. [OptiGUI](https://modrinth.com/mod/optigui) - a client side drop-in replacement for OptiFine custom GUIs.
 14. [CIT Resewn](https://modrinth.com/mod/cit-resewn) - re-implements MCPatcher's CIT.
 15. [EMF](https://modrinth.com/mod/entity-model-features) - OptiFine format Custom Entity Model replacement mod.
-16. [ETF](https://modrinth.com/mod/entitytexturefeatures) - emissive, random & custom texture support for entities in resourcepacks just like Optifine.
+16. [ETF](https://modrinth.com/mod/entitytexturefeatures) - emissive, random & custom texture support for entities in resourcepacks just like OptiFine.
 
 ## Technical mods
 1. [Litematica](https://www.curseforge.com/minecraft/mc-mods/litematica) - display a hologram version of a structure, which shows you exactly how to build the structure and where to place the blocks.
