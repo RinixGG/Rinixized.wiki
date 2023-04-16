@@ -1,4 +1,4 @@
-# Mod list of modpack
+# Mod list
 
 ## Optimization mods
 1. [Sodium](https://modrinth.com/mod/sodium) - significantly improves FPS and frame rate stability.
