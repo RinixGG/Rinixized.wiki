@@ -32,7 +32,7 @@
 12. [Animatica](https://modrinth.com/mod/animatica) - mod implementing the OptiFine/MCPatcher animated texture format.
 13. [OptiGUI](https://modrinth.com/mod/optigui) - a client side drop-in replacement for OptiFine custom GUIs.
 14. [CIT Resewn](https://modrinth.com/mod/cit-resewn) - re-implements MCPatcher's CIT.
-15. [CEM](https://modrinth.com/mod/cem) - adds Custom Entity Models support. (Will be replaced with EMF soon)
+15. [EMF](https://modrinth.com/mod/entity-model-features) - OptiFine format Custom Entity Model replacement mod.
 16. [ETF](https://modrinth.com/mod/entitytexturefeatures) - emissive, random & custom texture support for entities in resourcepacks just like Optifine.
 
 ## Technical mods
