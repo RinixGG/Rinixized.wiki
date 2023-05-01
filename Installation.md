@@ -7,7 +7,7 @@ I highly recommend you to use [Prism Launcher](https://prismlauncher.org) becaus
 4. Select and install the latest version
 ## How to update modpack
 When the modpack got updated you can update it in your launcher:
-1. Select "Edit" on the right menu
+1. Select "Edit" in the right menu
 2. Go to "Modrinth" tab
 3. Press "Update pack" button
 
